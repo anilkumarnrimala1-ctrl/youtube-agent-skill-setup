@@ -1,0 +1,18 @@
+NINE BRAINS — a 1930s rubber-hose cartoon Short (36 s, 9:16)
+
+Picture: drawn entirely in code (canvas 2D), no images or footage.
+Score: original composition (music/score.py).
+Sound effects: synthesised in code (mix.py), no recorded samples.
+
+Sample libraries (CC0 1.0, public domain dedication)
+  VS Chamber Orchestra: Community Edition — Versilian Studios
+    https://github.com/sgossner/VSCO-2-CE
+  Versilian Community Sample Library (VCSL) — Versilian Studios
+    https://github.com/sgossner/VCSL
+
+Fonts (SIL Open Font License 1.1, licence files in fonts/)
+  Shrikhand — Jonny Pinhorn            https://github.com/google/fonts/tree/main/ofl/shrikhand
+  Limelight — Eben Sorkin              https://github.com/google/fonts/tree/main/ofl/limelight
+  IM FELL English SC — Igino Marini    https://github.com/google/fonts/tree/main/ofl/imfellenglishsc
+
+Production toolkit: Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar), see its LICENSE.

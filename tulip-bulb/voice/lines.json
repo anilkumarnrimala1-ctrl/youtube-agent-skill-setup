@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1637, one flower bulb cost as much as a house in Amsterdam.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Tulips were new in Holland. And everyone wanted the rare striped ones.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "The rarest was called Semper Augustus. Red and white, like flames.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "People traded bulbs in taverns. Not even flowers. Just promises on paper.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "Prices doubled, then doubled again. One bulb was priced at ten thousand guilders.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "Reportedly enough to buy a grand house on a canal.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "Then one February day in Haarlem, nobody showed up to buy.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "Prices crashed in days. The promises were worth nothing.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Would you have paid a house for a flower... or sold yours just in time?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1858, London smelled so bad that Parliament finally paid to fix it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why so bad?"
+ },
+ {
+  "id": "l2",
+  "text": "The River Thames was an open sewer, and a hot summer cooked it. They called it the Great Stink.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what did they do?"
+ },
+ {
+  "id": "l3",
+  "text": "Politicians soaked their curtains in lime to block the smell.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did that work?"
+ },
+ {
+  "id": "l4",
+  "text": "Engineer Joseph Bazalgette got the job: eighty-two miles of giant tunnels to carry the sewage away.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how big?"
+ },
+ {
+  "id": "l5",
+  "text": "Then he doubled the size of the pipes, saying they would only get to do this once.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "was he right?"
+ },
+ {
+  "id": "l6",
+  "text": "London's population more than doubled. His tunnels coped, and many still work today.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l7",
+  "text": "Genius foresight, or lucky overkill?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

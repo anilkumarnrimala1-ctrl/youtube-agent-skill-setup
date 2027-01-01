@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l1",
+  "text": "One man survived two atomic bombs, three days apart.",
+  "loop": "how is that possible?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "Tsutomu Yamaguchi was an engineer on a business trip to Hiroshima.",
+  "loop": "what happened?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "On August sixth, 1945, he was about three kilometers away when the first bomb exploded.",
+  "loop": "did he survive?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "The blast burned his upper body and burst his eardrums. But he was alive.",
+  "loop": "where did he go?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "He took a train home… to Nagasaki.",
+  "loop": "no way.",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "On August ninth, he was telling his boss about the giant flash… when another flash filled the window.",
+  "loop": "did he survive again?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "He survived again. He lived to ninety-three, and spent his life speaking out against nuclear weapons.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "Was he the luckiest man alive, or the unluckiest? Comment below.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

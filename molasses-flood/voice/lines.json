@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1919, a giant wave crushed a street in Boston… and it wasn't water.",
+  "loop": "then what was it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "It was molasses. More than two million gallons of sticky syrup.",
+  "loop": "where did it come from?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "It sat in a huge steel tank that leaked so badly, workers painted it brown to hide the leaks.",
+  "loop": "did anyone fix it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "Nobody did. On January fifteenth, the tank burst open.",
+  "loop": "how big was the wave?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "A brown wave, up to twenty-five feet high, tore through the streets at thirty-five miles an hour.",
+  "loop": "could people escape it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "But the speed wasn't the real killer.",
+  "loop": "then what was?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "As the evening turned cold, the molasses thickened like wet cement, and trapped people where they fell. Twenty-one people died.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "Was it a freak accident, or a disaster someone saw coming? Comment below.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

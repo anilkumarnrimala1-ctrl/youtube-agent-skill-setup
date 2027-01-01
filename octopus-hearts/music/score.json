@@ -1,0 +1,32 @@
+{
+ "bpm": 120,
+ "dur": 36.0,
+ "hits": {
+  "title": 1.5,
+  "count1": 6.0,
+  "count2": 6.5,
+  "count3": 7.0,
+  "laugh": 9.0,
+  "crouch": 11.0,
+  "snap": 11.5,
+  "stop": 19.0,
+  "slam": 20.0,
+  "bottle": 21.0,
+  "shrug": 23.8,
+  "wah": 25.0,
+  "keychange": 28.0,
+  "wink": 31.8,
+  "iris": 32.12,
+  "final": 33.0
+ },
+ "silence_peak": 0.0,
+ "band_db": {
+  "20-120": -18.06999969482422,
+  "120-500": -7.849999904632568,
+  "500-2k": -2.6500000953674316,
+  "2k-8k": -5.619999885559082
+ },
+ "credits": [
+  "Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)"
+ ]
+}

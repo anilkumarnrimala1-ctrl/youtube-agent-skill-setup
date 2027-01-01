@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "Sailors could not tell where they were at sea, so Britain offered a fortune to fix it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how much?"
+ },
+ {
+  "id": "l2",
+  "text": "In 1714, the Longitude Prize offered twenty thousand pounds.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "who won?"
+ },
+ {
+  "id": "l3",
+  "text": "Astronomers said the answer was in the stars. A carpenter named John Harrison said: a clock.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why a clock?"
+ },
+ {
+  "id": "l4",
+  "text": "Know the time back home, compare it to noon at sea, and the gap tells you how far east or west you are.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so easy?"
+ },
+ {
+  "id": "l5",
+  "text": "But no clock could keep time on a rolling ship. Harrison spent over forty years building one that could.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did it?"
+ },
+ {
+  "id": "l6",
+  "text": "In 1761, his watch sailed to Jamaica and lost just five seconds.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did he get paid?"
+ },
+ {
+  "id": "l7",
+  "text": "The Board still refused to pay. The King stepped in, and Harrison finally got his money at eighty.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Was Harrison robbed, or did the Board just do its job?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1998, a dog won an election in Kentucky. And dogs have never lost since.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Rabbit Hash is a tiny river town. No real government. Just one general store.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "To fix up the old church, the town held a vote for mayor. One dollar, one vote.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "Anyone could run. Even pets. A dog named Goofy won.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "Since then, every mayor of Rabbit Hash has been a dog.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "In 2020, a French bulldog named Wilbur won with over thirteen thousand votes. A record.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "The job is mostly greeting tourists on the store porch.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "So... would a dog do worse than your mayor, or better?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

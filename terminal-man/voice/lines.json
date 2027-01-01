@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1988, a man walked into a Paris airport. He stayed eighteen years.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Mehran Karimi Nasseri was a refugee from Iran. He said his papers were stolen.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "Britain sent him back. France couldn't send him anywhere. So he stayed in Terminal One.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "He slept on a red bench. Washed in the bathrooms. Staff called him Sir Alfred.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "He read, kept a diary, and gave interviews to anyone who asked.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "A film studio reportedly bought his story. It became The Terminal, with Tom Hanks.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "When papers finally came... he reportedly refused to sign them.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "He left in 2006, only because he got sick.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Was the airport his prison... or his home?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1984, a doctor drank a cup of bacteria to prove everyone wrong.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why?"
+ },
+ {
+  "id": "l2",
+  "text": "Doctors said stomach ulcers came from stress and spicy food.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "was that true?"
+ },
+ {
+  "id": "l3",
+  "text": "Barry Marshall and Robin Warren found a bacterium living in ulcer patients' stomachs.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did anyone believe them?"
+ },
+ {
+  "id": "l4",
+  "text": "Nobody did. Nothing can live in stomach acid, they said.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so what did he do?"
+ },
+ {
+  "id": "l5",
+  "text": "So Marshall drank the bacteria himself.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what happened?"
+ },
+ {
+  "id": "l6",
+  "text": "Days later he was vomiting, with an inflamed stomach. Antibiotics cured him.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "then?"
+ },
+ {
+  "id": "l7",
+  "text": "Ulcers turned out to be curable. In 2005, the pair won the Nobel Prize.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Brave genius, or reckless doctor?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

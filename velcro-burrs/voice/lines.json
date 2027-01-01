@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1941, a dog came home covered in burrs. That's how we got Velcro.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "George de Mestral was out walking in the Swiss Alps with his dog.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "Back home, he looked at the burrs under a microscope.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "Each one was covered in tiny hooks. They grabbed the loops in fur and cloth.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "So he copied it. Hooks on one strip, loops on the other.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "It took him years to get it right.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "He named it after two French words. Velours and crochet. Velvet... and hook.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "In 1955, he got the patent. Later, NASA took it to space.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Just a messy dog... or the best walk ever taken?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

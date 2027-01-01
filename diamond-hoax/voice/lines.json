@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1872, two broke miners walked into a bank with a bag full of diamonds.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "where from?"
+ },
+ {
+  "id": "l2",
+  "text": "They said they had found a secret field in the desert where diamonds lay on the ground.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did anyone believe them?"
+ },
+ {
+  "id": "l3",
+  "text": "The richest bankers in San Francisco went crazy. Tiffany's in New York said the stones were real.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so was it real?"
+ },
+ {
+  "id": "l4",
+  "text": "A top mining expert was led to the field, blindfolded. He found diamonds and rubies everywhere.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what did the bankers do?"
+ },
+ {
+  "id": "l5",
+  "text": "So the bankers paid the two miners over half a million dollars.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "was there a catch?"
+ },
+ {
+  "id": "l6",
+  "text": "But a young geologist went to the field and noticed something strange.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what?"
+ },
+ {
+  "id": "l7",
+  "text": "The gems were only in freshly dug dirt. And one diamond had already been cut by a jeweller.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so what really happened?"
+ },
+ {
+  "id": "l8",
+  "text": "The miners had bought cheap gems in London and scattered them on the ground.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l9",
+  "text": "They mostly got away with the money. Genius, or just crooks?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

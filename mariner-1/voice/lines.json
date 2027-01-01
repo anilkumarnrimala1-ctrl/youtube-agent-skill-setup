@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1962, NASA blew up its own rocket, because of one tiny missing line.",
+  "loop": "what line?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "The rocket carried Mariner One, America's first probe to Venus.",
+  "loop": "what went wrong?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "Minutes after launch, it started swerving off course.",
+  "loop": "could they save it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "It could crash into shipping lanes, so a safety officer pressed the destruct button.",
+  "loop": "why did it swerve?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "Engineers traced the problem to one handwritten equation.",
+  "loop": "what was wrong with it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "A symbol needed a small bar over it. When the equation was typed into the computer, the bar was left out.",
+  "loop": "that's it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "That missing mark made the rocket overreact to tiny wobbles. Eighteen and a half million dollars, gone. A writer called it the most expensive hyphen in history.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "Who's to blame, the person who typed it, or the people who didn't check it? Comment below.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

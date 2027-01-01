@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1945, a farmer cut off a chicken's head. And the chicken just kept walking.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how?"
+ },
+ {
+  "id": "l2",
+  "text": "Lloyd Olsen of Colorado wanted it for dinner. But his axe missed one key spot.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "which spot?"
+ },
+ {
+  "id": "l3",
+  "text": "Most of the brain stem was left, and a blood clot stopped the bleeding.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so what did the chicken do?"
+ },
+ {
+  "id": "l4",
+  "text": "So Mike the chicken kept trying to peck, preen, and even crow. With no head.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how did it eat?"
+ },
+ {
+  "id": "l5",
+  "text": "The Olsens fed him with an eyedropper, straight down his throat.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "then what?"
+ },
+ {
+  "id": "l6",
+  "text": "Then they took him on tour. People paid twenty-five cents to see him.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how much did he make?"
+ },
+ {
+  "id": "l7",
+  "text": "At his peak, Mike earned about forty-five hundred dollars a month.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "He lived for eighteen months without a head. Miracle, or the luckiest chicken ever?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

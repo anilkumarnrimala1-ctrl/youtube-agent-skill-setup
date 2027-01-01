@@ -1,0 +1,13 @@
+[
+ {"id":"l1","text":"You'd never guess what saved Rome in 390 BC. Not soldiers. Geese.","voice":"am_michael","speed":1.05},
+ {"id":"l2","text":"A huge army of Gauls had burned the city.","voice":"am_michael","speed":1.08},
+ {"id":"l3","text":"Only one hill still held out: the Capitol, packed with starving Roman soldiers.","voice":"am_michael","speed":1.08},
+ {"id":"l4","text":"One night, the Gauls found a hidden path up the cliff.","voice":"am_michael","speed":1.08},
+ {"id":"l5","text":"They climbed in total silence. Even the guard dogs slept right through it.","voice":"am_michael","speed":1.08},
+ {"id":"l6","text":"But at the top lived the sacred geese of the goddess Juno.","voice":"am_michael","speed":1.08},
+ {"id":"l7","text":"And geese do not like visitors.","voice":"am_michael","speed":1.0},
+ {"id":"l8","text":"Their honking woke a soldier named Marcus Manlius.","voice":"am_michael","speed":1.08},
+ {"id":"l9","text":"He grabbed his shield, and shoved the first Gaul right back off the cliff.","voice":"am_michael","speed":1.08},
+ {"id":"l10","text":"The attack failed. Rome survived, thanks to some very angry geese.","voice":"am_michael","speed":1.05},
+ {"id":"l11","text":"Follow for more history!","voice":"am_michael","speed":1.05}
+]

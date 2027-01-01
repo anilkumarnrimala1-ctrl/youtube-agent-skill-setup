@@ -1,0 +1,8 @@
+l1: In@0.02 1847,@0.44 a@2.45 doctor@2.67 saved@3.09 hundreds@3.45 of@3.97 mothers@4.14 by@4.50 asking@4.77 doctors@5.14 to@5.61 wash@5.83 their@6.14 hands.@6.36 They@7.19 hated@7.35 him@7.65 for@7.84 it.@8.04
+l2: In@0.03 a@0.20 Vienna@0.37 hospital,@0.66 mothers@1.50 in@1.83 one@2.02 ward@2.27 died@2.59 of@2.88 fever@3.03 far@3.36 more@3.64 often@3.93 than@4.21 in@4.41 the@4.61 ward@4.76 next@5.09 door.@5.42
+l3: In@0.03 the@0.22 deadly@0.37 ward,@0.68 doctors@1.40 came@1.83 straight@2.13 from@2.52 cutting@2.77 up@3.11 bodies@3.31 to@3.70 deliver@3.91 babies.@4.29
+l4: Ignaz@0.03 Semmelweis@0.37 made@0.95 them@1.24 scrub@1.50 their@1.84 hands@2.05 in@2.39 chlorine@2.60 first.@3.08
+l5: Deaths@0.02 in@0.31 his@0.51 ward@0.75 fell@1.08 from@1.33 about@1.57 one@1.91 in@2.15 ten@2.35 to@2.59 about@2.79 one@3.12 in@3.37 a@3.57 hundred.@3.77
+l6: No.@0.02 Doctors@0.32 were@0.84 insulted.@1.09 They@2.03 refused@2.21 to@2.64 believe@2.83 their@3.17 hands@3.35 could@3.66 kill.@3.89
+l7: Semmelweis@0.02 lost@0.64 his@0.96 job,@1.24 and@2.01 died@2.22 in@2.52 an@2.73 asylum@2.90 before@3.34 the@3.74 world@3.90 accepted@4.25 his@4.74 idea.@5.00
+l8: Ignored@0.03 genius,@0.52 or@1.34 did@1.50 he@1.71 just@1.87 fail@2.14 to@2.38 convince?@2.54

@@ -1,0 +1,8 @@
+l1: Sailors@0.02 could@0.40 not@0.64 tell@0.93 where@1.18 they@1.42 were@1.62 at@1.82 sea,@1.98 so@2.57 Britain@2.78 offered@3.11 a@3.36 fortune@3.53 to@3.93 fix@4.11 it.@4.36
+l2: In@0.03 1714,@0.43 the@2.42 Longitude@2.60 Prize@3.29 offered@3.67 twenty@4.00 thousand@4.44 pounds.@4.92
+l3: Astronomers@0.03 said@0.65 the@0.90 answer@1.06 was@1.36 in@1.56 the@1.77 stars.@1.93 A@2.74 carpenter@2.94 named@3.44 John@3.77 Harrison@4.10 said:@4.52 a@5.07 clock.@5.28
+l4: Know@0.02 the@0.27 time@0.42 back@0.71 home,@0.96 compare@1.51 it@1.87 to@2.02 noon@2.22 at@2.50 sea,@2.65 and@3.27 the@3.46 gap@3.60 tells@3.83 you@4.10 how@4.29 far@4.52 east@4.79 or@5.06 west@5.25 you@5.52 are.@5.70
+l5: But@0.02 no@0.24 clock@0.46 could@0.75 keep@0.97 time@1.23 on@1.49 a@1.67 rolling@1.84 ship.@2.18 Harrison@2.95 spent@3.38 over@3.73 forty@4.02 years@4.41 building@4.71 one@5.10 that@5.35 could.@5.60
+l6: In@0.03 1761,@0.46 his@2.54 watch@2.81 sailed@3.17 to@3.53 Jamaica@3.75 and@4.26 lost@4.48 just@4.79 five@5.16 seconds.@5.47
+l7: The@0.03 Board@0.18 still@0.50 refused@0.77 to@1.22 pay.@1.41 The@2.12 King@2.29 stepped@2.55 in,@2.91 and@3.34 Harrison@3.54 finally@3.95 got@4.36 his@4.64 money@4.88 at@5.17 eighty.@5.32
+l8: Was@0.03 Harrison@0.25 robbed,@0.73 or@1.39 did@1.55 the@1.76 Board@1.89 just@2.16 do@2.44 its@2.64 job?@2.80

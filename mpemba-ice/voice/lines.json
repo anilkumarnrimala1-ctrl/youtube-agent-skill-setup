@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1963, a schoolboy in Tanzania put his ice cream mix in the freezer while it was still hot.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "His classmates let theirs cool first, but Erasto Mpemba didn't want to lose the last space.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "Everyone laughed. Hot milk in a freezer? His teacher called it Mpemba's physics.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "An hour and a half later, they opened the freezer.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "His hot mix had frozen. Theirs was still a thick liquid.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "Years later, a physics professor tested it in his lab, and the hot water froze first.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "Today it's called the Mpemba effect, and scientists still argue about why it happens.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "A real law of nature, or just a lucky freezer?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

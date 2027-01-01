@@ -1,0 +1,7 @@
+l1: In@0.02 1858,@0.39 London@2.25 smelled@2.65 so@3.00 bad@3.26 that@3.52 Parliament@3.78 finally@4.37 paid@4.81 to@5.12 fix@5.33 it.@5.63
+l2: The@0.03 River@0.21 Thames@0.53 was@0.86 an@1.09 open@1.26 sewer,@1.64 and@2.11 a@2.28 hot@2.45 summer@2.70 cooked@2.94 it.@3.19 They@3.81 called@3.98 it@4.26 the@4.40 Great@4.53 Stink.@4.82
+l3: Politicians@0.03 soaked@0.70 their@1.05 curtains@1.26 in@1.70 lime@1.91 to@2.21 block@2.42 the@2.77 smell.@2.93
+l4: Engineer@0.03 Joseph@0.58 Bazalgette@1.03 got@1.63 the@1.94 job:@2.10 eighty-two@2.94 miles@3.44 of@3.81 giant@3.97 tunnels@4.43 to@4.84 carry@5.06 the@5.37 sewage@5.54 away.@5.95
+l5: Then@0.02 he@0.26 doubled@0.46 the@0.82 size@0.98 of@1.26 the@1.41 pipes,@1.56 saying@2.20 they@2.50 would@2.67 only@2.89 get@3.19 to@3.40 do@3.58 this@3.80 once.@4.01
+l6: London's@0.03 population@0.46 more@1.17 than@1.46 doubled.@1.66 His@2.44 tunnels@2.70 coped,@3.10 and@3.58 many@3.76 still@4.03 work@4.29 today.@4.55
+l7: Genius@0.03 foresight,@0.48 or@1.03 lucky@1.24 overkill?@1.55

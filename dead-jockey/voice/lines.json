@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1923, a jockey won his first ever race, while he was already dead.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how?"
+ },
+ {
+  "id": "l2",
+  "text": "Frank Hayes was a stable hand who had never won a race.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "his big chance?"
+ },
+ {
+  "id": "l3",
+  "text": "At Belmont Park in New York, he rode a horse called Sweet Kiss, at twenty to one odds.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "the race?"
+ },
+ {
+  "id": "l4",
+  "text": "Somewhere during the race, his heart gave out. But he stayed in the saddle.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and the horse?"
+ },
+ {
+  "id": "l5",
+  "text": "Sweet Kiss kept running, cleared the last jump, and crossed the line first.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "then?"
+ },
+ {
+  "id": "l6",
+  "text": "Officials ran over to congratulate him, and found he was dead.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did the win count?"
+ },
+ {
+  "id": "l7",
+  "text": "It did. The horse never raced again, and got a new nickname: Sweet Kiss of Death.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "A true winner, or should the race not count?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

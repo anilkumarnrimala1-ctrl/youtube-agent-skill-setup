@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 2006, a man traded one red paperclip for a house.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Kyle MacDonald, from Canada, started with a single red paperclip.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "He traded it for a pen shaped like a fish.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "The pen for a doorknob. The doorknob for a camping stove.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "Then a generator. A party kit. A snowmobile. A truck.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "A record deal. A year of rent. An afternoon with rock star Alice Cooper.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "Then a role in a movie... and a small town traded him a house for it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "Fourteen trades. About one year. One house, in Kipling, Saskatchewan.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Lucky trader... or the best deal ever made?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

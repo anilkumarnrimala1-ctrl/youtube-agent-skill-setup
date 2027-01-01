@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1628, Sweden launched the mightiest warship in the world. It sank before it left the harbour.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how?"
+ },
+ {
+  "id": "l2",
+  "text": "The Vasa carried sixty-four bronze cannons on two gun decks.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "the problem?"
+ },
+ {
+  "id": "l3",
+  "text": "The King wanted it bigger and more heavily armed, so it was far too tall and top-heavy.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did anyone notice?"
+ },
+ {
+  "id": "l4",
+  "text": "In a test, thirty sailors ran across the deck. It rocked so hard, they stopped the test.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and?"
+ },
+ {
+  "id": "l5",
+  "text": "With the King away at war, nobody dared stop the launch.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "the big day?"
+ },
+ {
+  "id": "l6",
+  "text": "A light gust hit, the ship leaned over, water poured into the gun ports, and it sank after about thirteen hundred metres.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "then?"
+ },
+ {
+  "id": "l7",
+  "text": "Three hundred and thirty three years later, it was lifted out almost whole. It's now a museum in Stockholm.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Whose fault was it: the King, or the builders?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

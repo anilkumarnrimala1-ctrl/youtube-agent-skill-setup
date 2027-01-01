@@ -1,0 +1,93 @@
+[
+ {
+  "id": "l1",
+  "text": "The winner of the nineteen-oh-four Olympic marathon was fed rat poison… and the man who finished first rode in a car.",
+  "loop": "how is that possible?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "Saint Louis. Thirty-degree heat, dusty roads, and one water stop.",
+  "loop": "who survives this?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "Fred Lorz cramped up after nine miles. So he climbed into a car.",
+  "loop": "does anyone notice?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "The car broke down. Lorz hopped out… and kept running.",
+  "loop": "what happens at the finish?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "He crossed the line first, and was nearly crowned champion.",
+  "loop": "will he get away with it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "Then someone spoke up. He'd ridden in a car! Lorz said it was a joke.",
+  "loop": "so who really won?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "He was banned. And the real leader, Thomas Hicks, was collapsing.",
+  "loop": "does Hicks make it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "His trainers' cure? Strychnine. Rat poison. In raw egg whites.",
+  "loop": "does it work?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l9",
+  "text": "Miles later, another dose… washed down with brandy.",
+  "loop": "is he even alive?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l10",
+  "text": "Near the end, his trainers had to hold him up.",
+  "loop": "will he finish?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l11",
+  "text": "And a Cuban mailman, broke from gambling, ran in cut-off trousers… and still came fourth.",
+  "loop": "so who won?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l12",
+  "text": "Hicks won in three hours twenty-eight. The slowest Olympic marathon ever.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l13",
+  "text": "So who really deserved gold? The man in the car… or the man on rat poison?",
+  "loop": "?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

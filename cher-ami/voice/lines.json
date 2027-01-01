@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1918, almost two hundred trapped soldiers were saved by a pigeon.",
+  "loop": "how?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "An American battalion was surrounded by the enemy in a forest in France.",
+  "loop": "what happened next?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "Then their own army started shelling them by mistake.",
+  "loop": "could they call for help?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "They had no radio. Only pigeons. The others were shot down.",
+  "loop": "was there one left?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "Their last bird was named Cher Ami.",
+  "loop": "did it make it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "It was shot through the chest, blinded in one eye, and its leg was hanging by a thread… but it kept flying.",
+  "loop": "did it get there?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "It reached headquarters in about twenty-five minutes. The shelling stopped, and one hundred and ninety-four men survived.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "Was Cher Ami a hero, or just a bird flying home? Comment below.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

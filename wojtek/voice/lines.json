@@ -1,0 +1,100 @@
+[
+ {
+  "id": "l1",
+  "text": "One soldier in World War Two had no gun, no boots, and walked on four legs.",
+  "loop": "who was he?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "His name was Wojtek. And he was a bear.",
+  "loop": "a bear?! how did a bear join an army?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "In nineteen forty-two, Polish soldiers crossing Iran adopted him as a tiny orphan cub.",
+  "loop": "then what?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "They fed him milk from a vodka bottle. And he grew. And grew.",
+  "loop": "how big? what did he do?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "He wrestled the soldiers, drank beer, and even ate cigarettes.",
+  "loop": "so he was just a pet?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "Then the army was ordered to sail to Italy. And pets were not allowed on the ships.",
+  "loop": "did they leave him?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "Leave their friend behind? The men refused.",
+  "loop": "then how?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "Instead, they enlisted him. Private Wojtek, with a rank and a serial number.",
+  "loop": "what happened in Italy?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l9",
+  "text": "In Italy, they marched into Monte Cassino, one of the bloodiest battles of the war.",
+  "loop": "what could a bear do there?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l10",
+  "text": "Under fire, the men hauled heavy crates of artillery shells.",
+  "loop": "and Wojtek?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l11",
+  "text": "Wojtek watched them. Then he stood up on two legs.",
+  "loop": "what did he do?!",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l12",
+  "text": "Witnesses say he carried crate after crate of shells, and never dropped one.",
+  "loop": "did anyone notice?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l13",
+  "text": "The army made him a corporal, and his company's badge became a bear carrying a shell.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l14",
+  "text": "Was Wojtek a real soldier? Or just a bear who would not leave his family?",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

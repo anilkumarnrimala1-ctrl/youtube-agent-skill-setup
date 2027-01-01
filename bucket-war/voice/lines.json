@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1325, two Italian cities went to war, and the winners stole a bucket.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "a bucket?"
+ },
+ {
+  "id": "l2",
+  "text": "Modena and Bologna were bitter rivals. Bologna gathered an army of about thirty thousand.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and Modena?"
+ },
+ {
+  "id": "l3",
+  "text": "Modena had around seven thousand soldiers.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "who won?"
+ },
+ {
+  "id": "l4",
+  "text": "At Zappolino, the small army crushed the big one. Around two thousand men died.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "then?"
+ },
+ {
+  "id": "l5",
+  "text": "The Modenese chased the enemy to Bologna's walls, and took a wooden bucket from a city well.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why a bucket?"
+ },
+ {
+  "id": "l6",
+  "text": "To humiliate them. Bologna demanded it back. Modena said no.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and today?"
+ },
+ {
+  "id": "l7",
+  "text": "Seven hundred years later, Modena still keeps the bucket, in its town hall.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "The silliest trophy in history, or the perfect insult?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

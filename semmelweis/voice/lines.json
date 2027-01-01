@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1847, a doctor saved hundreds of mothers by asking doctors to wash their hands. They hated him for it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why?"
+ },
+ {
+  "id": "l2",
+  "text": "In a Vienna hospital, mothers in one ward died of fever far more often than in the ward next door.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what was different?"
+ },
+ {
+  "id": "l3",
+  "text": "In the deadly ward, doctors came straight from cutting up bodies to deliver babies.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so?"
+ },
+ {
+  "id": "l4",
+  "text": "Ignaz Semmelweis made them scrub their hands in chlorine first.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did it work?"
+ },
+ {
+  "id": "l5",
+  "text": "Deaths in his ward fell from about one in ten to about one in a hundred.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "they thanked him?"
+ },
+ {
+  "id": "l6",
+  "text": "No. Doctors were insulted. They refused to believe their hands could kill.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what became of him?"
+ },
+ {
+  "id": "l7",
+  "text": "Semmelweis lost his job, and died in an asylum before the world accepted his idea.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Ignored genius, or did he just fail to convince?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

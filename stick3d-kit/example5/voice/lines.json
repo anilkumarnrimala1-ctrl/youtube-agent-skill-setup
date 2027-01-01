@@ -1,0 +1,107 @@
+[
+ {
+  "id": "l1",
+  "text": "One Japanese soldier refused to believe World War Two was over, for twenty-nine years.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why wouldn't he believe it? what happened?"
+ },
+ {
+  "id": "l2",
+  "text": "His name was Hiroo Onoda.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "who is he, where was he?"
+ },
+ {
+  "id": "l3",
+  "text": "In nineteen forty-four, he was sent to an island in the Philippines, with one order.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what order?"
+ },
+ {
+  "id": "l4",
+  "text": "Never surrender.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what happens when the war ends?"
+ },
+ {
+  "id": "l5",
+  "text": "Months later, the war ended. Planes dropped leaflets saying so.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so he went home… right?"
+ },
+ {
+  "id": "l6",
+  "text": "Onoda read them, and decided they were a trick.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "a trick?! then what?"
+ },
+ {
+  "id": "l7",
+  "text": "So he stayed. Through the fifties. The sixties. Every day, choosing his orders over going home.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how does this ever end?"
+ },
+ {
+  "id": "l8",
+  "text": "Then, in nineteen seventy-four, a young traveler went looking for him.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "who, and why?"
+ },
+ {
+  "id": "l9",
+  "text": "Norio Suzuki said he was searching for three things: Onoda, a panda, and the Abominable Snowman.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did he find him?"
+ },
+ {
+  "id": "l10",
+  "text": "He found Onoda within days. But Onoda still refused to surrender.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "why?! what would it take?"
+ },
+ {
+  "id": "l11",
+  "text": "Only an order from his old commander could stop him.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "was the commander still alive?"
+ },
+ {
+  "id": "l12",
+  "text": "So Suzuki brought back his old commander, now a bookseller.",
+  "loop": "would Onoda obey him?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l13",
+  "text": "He faced Onoda in the jungle, and read him one last order.",
+  "loop": "what did the order say?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l14",
+  "text": "Stop fighting. After twenty-nine years, Onoda's war was finally over.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l15",
+  "text": "Was he a symbol of loyalty, or a man trapped by his orders?",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

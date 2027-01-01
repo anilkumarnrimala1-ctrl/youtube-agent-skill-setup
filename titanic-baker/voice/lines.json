@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "When the Titanic sank, its chief baker survived two hours in the freezing sea. He said his secret was whiskey.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "really?"
+ },
+ {
+  "id": "l2",
+  "text": "Charles Joughin was in bed when the ship hit the iceberg.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what did he do?"
+ },
+ {
+  "id": "l3",
+  "text": "First, he sent his bakers to carry bread to the lifeboats.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and then?"
+ },
+ {
+  "id": "l4",
+  "text": "Then he went back to his cabin and had a drink.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "while it sank?"
+ },
+ {
+  "id": "l5",
+  "text": "As the ship went down, he threw deck chairs into the sea so people could float.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "where was he?"
+ },
+ {
+  "id": "l6",
+  "text": "He held on at the very back of the ship, and rode it down like an elevator.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did he go under?"
+ },
+ {
+  "id": "l7",
+  "text": "He said his head barely got wet. Then he stayed in the icy water for about two hours.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "At dawn, a lifeboat pulled him out. Was it the whiskey, or just luck?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

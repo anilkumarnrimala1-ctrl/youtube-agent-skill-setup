@@ -1,0 +1,18 @@
+# renders and build output
+*.mp4
+*.wav
+*.mp3
+*.mov
+*.log
+out/
+stills/
+frames/
+node_modules/
+.venv/
+__pycache__/
+graphify-out/
+# secrets
+.env
+.env.*
+*.pem
+*.key

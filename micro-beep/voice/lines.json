@@ -1,0 +1,65 @@
+[
+ {
+  "id": "l1",
+  "text": "Me at 3 AM, stopping the microwave at zero zero one.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Because the beep... is the loudest sound on Earth.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "Two minutes. Leftover pizza. Silent mode: on.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "Three... two... I open the door. Like a ninja.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "Then the kitchen light turns on. It's Mom.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "Why didn't you let it finish?",
+  "voice": "af_bella",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "I take a bite. Frozen in the middle. Lava on the edges.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "So I put it back in. And it beeps. Five times.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Do you stop it at one second... or let it beep?",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ }
+]

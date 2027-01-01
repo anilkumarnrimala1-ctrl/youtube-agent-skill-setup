@@ -1,0 +1,6 @@
+The Pig War — made in code (three.js scene + canvas stick figures), ALONE 5 7 5 7.
+Voice: Kokoro-82M TTS (Apache-2.0), voice am_michael.
+Music: original score (music/score.py) played on core/audio/sampler.py instruments — VSCO 2 Community Edition / VCSL (CC0). See music/score.json.
+Sound effects: synthesised in mix.py.
+Font: Inter Display Black (SIL OFL 1.1), fonts/INTER-LICENSE.txt.
+3D: three.js (MIT). Characters, sets and story staging: original.

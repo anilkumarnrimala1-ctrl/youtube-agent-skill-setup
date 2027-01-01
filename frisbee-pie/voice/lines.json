@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "The Frisbee is named after a pie company.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "In Connecticut, the Frisbie Pie Company sold pies in metal tins.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "College students ate the pies... then threw the empty tins.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "The story goes, they yelled Frisbie, to warn people.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "In 1948, Fred Morrison made a flying disc out of plastic.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "In 1957, he sold his design to a toy company, Wham-O.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "Wham-O heard about the pie tins... and renamed it the Frisbee. With two E's.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "Morrison reportedly made millions from it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Pie trash... or the greatest toy ever?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

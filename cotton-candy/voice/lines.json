@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1897, a dentist invented cotton candy. Yes... a dentist.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "William Morrison fixed teeth in Nashville, Tennessee.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "He teamed up with a candy maker, John Wharton.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "Their machine spun hot sugar through tiny holes, into threads as fine as hair.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "They called it fairy floss.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "At the 1904 World's Fair, they sold sixty eight thousand boxes. Twenty five cents each.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "That was half the price of a ticket into the fair.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "In 1921, another dentist built his own machine. And the name cotton candy stuck.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Smart business... or the best way to find new patients?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

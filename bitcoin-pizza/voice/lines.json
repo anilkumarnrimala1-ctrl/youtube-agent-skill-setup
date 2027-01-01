@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 2010, a man paid ten thousand bitcoin for two pizzas.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Laszlo Hanyecz was a programmer in Florida.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "Bitcoin was brand new. Almost nobody used it to buy anything.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "So he posted online. Ten thousand bitcoin, for two large pizzas.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "Four days later, someone took the deal. Back then, it was worth about forty one dollars.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "It was the first time bitcoin bought something real.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "Years later, those coins were worth hundreds of millions of dollars.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "Every May twenty second, fans celebrate Bitcoin Pizza Day.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Worst purchase ever... or the pizza that made bitcoin real?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

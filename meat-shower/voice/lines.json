@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1876, it rained meat in Kentucky. Real meat.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how?"
+ },
+ {
+  "id": "l2",
+  "text": "Mrs. Crouch was making soap outside her farmhouse when chunks started falling from a clear sky.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how much?"
+ },
+ {
+  "id": "l3",
+  "text": "Pieces up to four inches wide covered the ground for about a hundred yards.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what was it?"
+ },
+ {
+  "id": "l4",
+  "text": "Two brave men tasted it. They guessed mutton. Or venison.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "were they right?"
+ },
+ {
+  "id": "l5",
+  "text": "Scientists tested it. Some of the pieces were lung.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so where did it come from?"
+ },
+ {
+  "id": "l6",
+  "text": "The best theory? A flock of vultures flew over the farm.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and?"
+ },
+ {
+  "id": "l7",
+  "text": "And threw up. Vultures do that to get lighter and escape fast.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Vulture vomit, or the strangest storm in history?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

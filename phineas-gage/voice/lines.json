@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1848, an iron rod shot straight through a man's head. And he got up and talked.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how?"
+ },
+ {
+  "id": "l2",
+  "text": "Phineas Gage was a railroad foreman in Vermont, blasting rock.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what went wrong?"
+ },
+ {
+  "id": "l3",
+  "text": "He was packing gunpowder into a hole with a long iron rod, when a spark lit it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what happened?"
+ },
+ {
+  "id": "l4",
+  "text": "The rod, over a metre long, went in under his cheek and out the top of his skull.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "where did it go?"
+ },
+ {
+  "id": "l5",
+  "text": "It landed about twenty-five metres away.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "and Gage?"
+ },
+ {
+  "id": "l6",
+  "text": "Gage stayed awake, rode to town in a cart, and told the doctor: here is business enough for you.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did he survive?"
+ },
+ {
+  "id": "l7",
+  "text": "He survived. But his friends said he was no longer Gage.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "He lived twelve more years. The same man, or a different person?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

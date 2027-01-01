@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "An eleven-year-old boy invented the popsicle by accident, then waited eighteen years to sell it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "In 1905, Frank Epperson mixed soda powder with water, and left the cup outside, with the stirring stick still in it.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "That night, the temperature dropped below freezing.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "In the morning, his drink was a block of ice, on a stick.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "He licked it. It was delicious. He showed it to every kid on the street.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "Eighteen years later, Frank finally patented it, as the Epsicle.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "But his own kids kept calling it Pop's sicle. So the name became Popsicle.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Genius inventor, or the luckiest forgetful kid ever?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

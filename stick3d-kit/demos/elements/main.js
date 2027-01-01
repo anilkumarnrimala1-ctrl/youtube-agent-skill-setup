@@ -1,0 +1,27 @@
+// demo: new elements — character accessories, water, pipe + hose, telegraph poles, tally board
+import * as THREE from 'three';
+import { makeStage, shoot, stdMat } from './engine/world.js';
+import * as TX from './engine/tex.js';
+import { person, drawPerson, Actor, DRESS, EXPR } from './engine/stick.js';
+import { atmos, crate } from './engine/town.js';
+import { water, pipe, hose, poles, tally } from './engine/elements.js';
+await document.fonts.load('900 40px "Inter Display"');
+const S = makeStage(1080, 1920, {}); S.ticks = [];
+S.dof.uniforms.aperture.value = .003; S.dof.uniforms.maxblur.value = .008;
+atmos(S, 'golden');
+const gr = new THREE.Mesh(new THREE.PlaneGeometry(60, 60).rotateX(-Math.PI / 2), stdMat('dirt', () => TX.ground({ cols: ['#c8a868', '#b89858', '#d8b878'], spk: ['#8a6a3a', '#e0c890'] }), { repeat: [14, 14] }));
+gr.position.z = 10; gr.receiveShadow = true; S.scene.add(gr);
+water(S, { z: -60, w: 300, d: 120, y: -.05, col: '#1a4a6a' });
+const P = c => new Actor(person(S), drawPerson, c);
+const pilot = P({ tunic: '#d8b040', hat: 'aviator', scarf: '#fbfbf5', moustache: 1 }), toff = P({ ...DRESS.officer, hat: 'kepi', hatCol: '#b8a070', tunic: '#b8a070', monocle: 1, medals: 0, moustache: 0 });
+const prof = P({ tunic: '#8a6a4a', hair: 'wild', hairCol: '#eeeeee', glasses: 1, pencil: 1, tie: '#2a6a3a' }), boss = P({ tunic: '#2c2c3a', jacket: '#2c2c3a', hat: 'tall', cigar: 1, moustache: '#ddd' }), kid = P({ tunic: '#f2ece0', pattern: 'stripes', p1: '#c8302a', hat: 'boater' });
+[[pilot, EXPR.proud], [toff, EXPR.smug], [prof, EXPR.happy], [boss, EXPR.suspicious], [kid, EXPR.cool ?? EXPR.smug]].forEach(([a, f], i) => a.at(-2 + i * 1, 0, 3).set({ face: f, look: .2 }));
+pipe(S, [[-6, .5, -2], [-2, .5, -2], [0, .5, -3], [0, .5, -8], [3, .5, -12]], { flange: 2.5, clamp: [.15, .55] });
+hose(S, [[1.5, .9, -1], [1.9, .3, -.6], [2.4, .25, -1.2], [2.6, .9, -1.6]]);
+crate(S, 1.6, 0, -1.4, { s: .6 });
+poles(S, [[-8, -6], [-8, -16], [-7, -26], [-6, -36]], {});
+const tb = tally(S, { title: 'JUNE', note: 'SQN SCORES', rows: [['A', 11, '#c8302a'], ['K', 6, '#aaa'], ['B', 4, '#aaa'], ['N', 1, '#aaa']] }); tb.position.set(-3.2, 1.6, .2); tb.rotation.y = .4;
+const C = [[[0, 1.6, 15], [0, 1.2, 3], 40], [[2.6, 1.6, 2.4], [.4, .6, -3.2], 50], [[-1.6, 1.7, 1.8], [-3.2, 1.55, .2], 40], [[0, 2.5, -21], [0, -1, -50], 55]];
+window.render = t => { Actor.now = t; S.ticks.forEach(f => f(t, S.camera)); tb.set(Math.min(1, t / 3)); const c = C[Math.min(3, Math.floor(t))];
+  shoot(S, c[0], c[1]); S.camera.fov = c[2]; S.camera.updateProjectionMatrix(); S.camera.updateMatrixWorld(); S.composer.render(); };
+window.DUR = 4; window.READY = true;

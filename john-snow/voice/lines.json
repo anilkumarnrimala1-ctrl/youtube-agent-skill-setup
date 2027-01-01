@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1854, a doctor stopped a deadly outbreak by taking the handle off one water pump.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "how?"
+ },
+ {
+  "id": "l2",
+  "text": "Cholera was killing hundreds in Soho, London. Experts blamed bad air.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "were they right?"
+ },
+ {
+  "id": "l3",
+  "text": "John Snow thought it was the water. So he went door to door, and marked every death on a map.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "what did it show?"
+ },
+ {
+  "id": "l4",
+  "text": "The deaths clustered around one pump, on Broad Street.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "any proof?"
+ },
+ {
+  "id": "l5",
+  "text": "A brewery right next to it lost no workers. They drank beer, not pump water.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "so what did he do?"
+ },
+ {
+  "id": "l6",
+  "text": "Snow convinced the local board to take the pump handle off.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "did it work?"
+ },
+ {
+  "id": "l7",
+  "text": "The outbreak, already fading, ended. But officials clung to bad air for years.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "A map that saved a city, or just good timing?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

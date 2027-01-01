@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "Corn flakes exist because two brothers forgot about a pot of boiled wheat.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "In 1894, the Kellogg brothers ran a health spa in Michigan, and fed patients very bland food.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "One day they were called away, and the wheat sat out until it went stale.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "Instead of throwing it away, they rolled it anyway.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "It broke into thin flakes. They toasted them, and the patients loved them.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "Later they tried corn. Will wanted to add sugar. John refused.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "So Will started his own company, and the brothers fought in court over the Kellogg name.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Happy accident, or the start of a family war?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

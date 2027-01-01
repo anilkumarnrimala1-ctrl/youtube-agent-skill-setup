@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1945, a candy bar melted in an engineer's pocket. That's how we got the microwave.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Percy Spencer worked at Raytheon, testing a tube called a magnetron.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "He stood next to it... and the candy bar in his pocket turned to goo.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "So he tried popcorn. It popped all over the lab.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "Then an egg. It cooked so fast, it burst.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "In 1947, the first microwave oven went on sale. The Radarange.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "It was almost six feet tall, and weighed about seven hundred fifty pounds.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l8",
+  "text": "Today, it fits on your kitchen counter.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l9",
+  "text": "Lucky accident... or the best snack break in history?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

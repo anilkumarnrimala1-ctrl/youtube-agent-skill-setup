@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l1",
+  "text": "The Leaning Tower of Pisa should have fallen over centuries ago. A war saved it.",
+  "loop": "how can a war save a tower?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l2",
+  "text": "Builders started it in 1173. Five years later, after just two floors, it began to lean.",
+  "loop": "why?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l3",
+  "text": "The ground underneath was soft clay and sand.",
+  "loop": "so did they stop?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l4",
+  "text": "Then war broke out, and construction stopped for almost a hundred years.",
+  "loop": "what did that do?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l5",
+  "text": "When building restarted, they even made the upper floors taller on one side to fight the lean.",
+  "loop": "did that fix it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l6",
+  "text": "It didn't. By 1990 it leaned so far, engineers closed it and pulled soil from under the high side.",
+  "loop": "so what really saved it?",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l7",
+  "text": "That old war. The long pause let the soft soil squeeze down and harden. Without it, the tower would likely have collapsed.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ },
+ {
+  "id": "l8",
+  "text": "Lucky accident, or genius builders? Comment below.",
+  "loop": "",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]

@@ -1,0 +1,8 @@
+l1: In@0.02 1984,@0.28 a@1.69 doctor@1.88 drank@2.25 a@2.57 cup@2.76 of@3.00 bacteria@3.15 to@3.60 prove@3.79 everyone@4.11 wrong.@4.56
+l2: Doctors@0.01 said@0.45 stomach@0.71 ulcers@1.11 came@1.46 from@1.76 stress@2.02 and@2.37 spicy@2.58 food.@2.98
+l3: Barry@0.02 Marshall@0.34 and@0.82 Robin@1.04 Warren@1.47 found@1.89 a@2.26 bacterium@2.49 living@3.06 in@3.44 ulcer@3.66 patients'@3.98 stomachs.@4.51
+l4: Nobody@0.02 did.@0.49 Nothing@1.09 can@1.41 live@1.64 in@1.92 stomach@2.11 acid,@2.48 they@2.75 said.@2.94
+l5: So@0.02 Marshall@0.28 drank@0.73 the@1.09 bacteria@1.26 himself.@1.76
+l6: Days@0.03 later@0.33 he@0.68 was@0.88 vomiting,@1.09 with@1.57 an@1.78 inflamed@1.94 stomach.@2.43 Antibiotics@3.24 cured@4.00 him.@4.34
+l7: Ulcers@0.03 turned@0.31 out@0.59 to@0.80 be@0.96 curable.@1.17 In@2.01 2005,@2.25 the@3.16 pair@3.34 won@3.63 the@3.91 Nobel@4.10 Prize.@4.54
+l8: Brave@0.03 genius,@0.41 or@0.93 reckless@1.16 doctor?@1.58

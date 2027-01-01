@@ -1,0 +1,13 @@
+NAPOLEON WAS NOT SHORT — a 30 s vertical historical-cartoon Short (A5 look: round white heads, thin black limbs, painted scenery)
+
+Picture: drawn entirely in code (canvas 2D, rendered frame by frame at 24 fps). No images, footage or AI image/video generation.
+Voice: Kokoro TTS (offline, voice bm_george), Apache-2.0 — https://github.com/thewh1teagle/kokoro-onnx
+Score: original composition (music/score.py). Sound effects: synthesised in code (mix.py).
+
+Sample libraries (CC0 1.0)
+  VS Chamber Orchestra: Community Edition — Versilian Studios   https://github.com/sgossner/VSCO-2-CE
+  Versilian Community Sample Library (VCSL) — Versilian Studios  https://github.com/sgossner/VCSL
+Fonts (SIL Open Font License 1.1, licence files in fonts/)
+  Shrikhand — Jonny Pinhorn · Limelight — Eben Sorkin · IM Fell English SC — Igino Marini
+Drawing style after the A5 Historical Cartoon style of stickman-video-director (github.com/kaomei/stickman-video-director, MIT).
+Production toolkit: Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).

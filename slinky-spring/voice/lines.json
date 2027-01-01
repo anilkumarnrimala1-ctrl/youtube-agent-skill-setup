@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l1",
+  "text": "In 1943, a navy engineer knocked a spring off a shelf, and it walked away.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l2",
+  "text": "Richard James was designing springs to keep ship instruments steady at sea.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l3",
+  "text": "One fell, but instead of landing, it stepped. Over and over, end over end.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l4",
+  "text": "He took it home. His wife Betty searched the dictionary for a name, and found slinky.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l5",
+  "text": "In 1945, they set up a demo in a Philadelphia department store, hoping to sell a few.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l6",
+  "text": "Four hundred sold in ninety minutes.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": "?"
+ },
+ {
+  "id": "l7",
+  "text": "Since then, more than three hundred million slinkies have been sold.",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "loop": ""
+ },
+ {
+  "id": "l8",
+  "text": "Genius invention, or just a spring that fell the right way?",
+  "voice": "am_michael",
+  "speed": 1.15
+ }
+]
